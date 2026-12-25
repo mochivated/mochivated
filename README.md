@@ -1,6 +1,7 @@
-<picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/workspace-phone.svg" width="100%"><img src="aset/workspace.svg" width="100%" alt="Pixel art of a workspace at night. A sign on the wall reads Daiva Fauzani. A monitor scrolls project names and the tools behind them, a shelf holds six books, and an orange cat sleeps on the floor."></picture>
+<p><picture><source media="(max-width: 700px) and (prefers-reduced-motion: reduce), (min-width: 768px) and (max-width: 1040px) and (prefers-reduced-motion: reduce)" srcset="aset/banner-phone-still.webp" width="100%"><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/banner-phone.webp" width="100%"><source media="(prefers-reduced-motion: reduce)" srcset="aset/banner-still.webp" width="100%"><img src="aset/banner.webp" width="100%" alt="ASCII art scene. Two figures sit on the moon facing a turning Earth. The one in the yellow jacket breaks into gold particles and comes back."></picture>
+<picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/terminal-phone.svg" width="100%"><img src="aset/terminal.svg" width="100%" alt="A terminal scrolls through mochivated.py, a short Python script that lists my name, city, studies, four projects with their tools, and the data science class I taught at DOSCOM for 39 people."></picture></p>
 
-The monitor scrolls my projects; the shelf holds a book for each tool I use.
+<sub>ASCII scene adapted from Cyberpunk: Edgerunners, The Moon. Credit: <a href="https://www.instagram.com/sungurcasina/">@sungurcasina</a> | https://github.com/aladfar/sungurcasina-ascii</sub>
 
 [Website](https://daivafauzani.my.id) · [LinkedIn](https://www.linkedin.com/in/daivafauzani)
 
@@ -12,4 +13,4 @@ The monitor scrolls my projects; the shelf holds a book for each tool I use.
 
 <a href="https://daivafauzani.my.id/bike.html"><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/bikes-by-hour-phone.svg" width="100%"><img src="aset/bikes-by-hour.svg" width="100%" alt="Bike rentals by hour. A grid of 24 hours by 7 days. Monday to Friday peak at 08:00 and again at 17:00 and 18:00. Saturday and Sunday peak from late morning to late afternoon. Busiest hour 17:00. Busiest day Friday. 3,292,679 rentals in total in 2011 and 2012."></picture></a>
 
-<sub>Pixel art drawn as plain SVG. Bike data: Capital Bikeshare, Washington, D.C., prepared by Fanaee-T and Gama (2013).</sub>
+<sub>Bike data: Capital Bikeshare, Washington, D.C., prepared by Fanaee-T and Gama (2013).</sub>
