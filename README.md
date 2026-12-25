@@ -1,16 +1,15 @@
-## Hi there 👋
+<picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/workspace-phone.svg" width="100%"><img src="aset/workspace.svg" width="100%" alt="Pixel art of a workspace at night. A sign on the wall reads Daiva Fauzani. A monitor scrolls project names and the tools behind them, a shelf holds six books, and an orange cat sleeps on the floor."></picture>
 
-<!--
-**mochivated/mochivated** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+The monitor scrolls my projects; the shelf holds a book for each tool I use.
 
-Here are some ideas to get you started:
+[Website](https://daivafauzani.my.id) · [LinkedIn](https://www.linkedin.com/in/daivafauzani)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+<p><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/about-phone.svg" width="100%"><img src="aset/about.svg" width="100%" alt="About. Daiva Fauzani. I trained as an accountant. Now I study Information Systems, build dashboards, and teach data science on campus. Semarang, Indonesia. Universitas Dian Nuswantoro. DOSCOM. Next to the text is an anime-style pixel portrait of Daiva with black hair, round glasses and a grey jacket."></picture>
+<picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/numbers-phone.svg" width="100%"><img src="aset/numbers.svg" width="100%" alt="Diploma GPA 3.59 out of 4. 4 projects built."></picture>
+<picture><source media="(max-width: 700px) and (prefers-color-scheme: light), (min-width: 768px) and (max-width: 1040px) and (prefers-color-scheme: light)" srcset="aset/projects-light-phone.svg" width="100%"><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/projects-phone.svg" width="100%"><source media="(prefers-color-scheme: light)" srcset="aset/projects-light.svg" width="100%"><img src="aset/projects.svg" width="100%" alt="Projects"></picture>
+<a href="https://daivafauzani.my.id/dashboard.html"><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/project-job-gap-phone.svg" width="100%"><img src="aset/project-job-gap.svg" width="50%" alt="Indonesia's hidden job gap. Unemployment fell in three years. Add people short of hours, and it rose 0.57 points. Power BI dashboard, in Indonesian."></picture></a><a href="https://daivafauzani.my.id/risk.html"><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/project-ai-jobs-phone.svg" width="100%"><img src="aset/project-ai-jobs.svg" width="50%" alt="How much of your job AI can do. 6.6 million people work in Indonesia's most AI-exposed groups. My adaptation of ILO work, not reviewed or endorsed by the ILO. Made with Python."></picture></a>
+<a href="https://daivafauzani.my.id/bike.html"><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/project-bikes-phone.svg" width="100%"><img src="aset/project-bikes.svg" width="50%" alt="Same bikes, two kinds of day. At 08:00 a working day averages 504 rentals and a day off 112. Dicoding course project in Python."></picture></a><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/project-plant-shop-phone.svg" width="100%"><img src="aset/project-plant-shop.svg" width="50%" alt="Stock system for a plant shop. My diploma project, built in 2025. An Excel VBA app for a shop that kept its stock records by hand."></picture></p>
+
+<a href="https://daivafauzani.my.id/bike.html"><picture><source media="(max-width: 700px), (min-width: 768px) and (max-width: 1040px)" srcset="aset/bikes-by-hour-phone.svg" width="100%"><img src="aset/bikes-by-hour.svg" width="100%" alt="Bike rentals by hour. A grid of 24 hours by 7 days. Monday to Friday peak at 08:00 and again at 17:00 and 18:00. Saturday and Sunday peak from late morning to late afternoon. Busiest hour 17:00. Busiest day Friday. 3,292,679 rentals in total in 2011 and 2012."></picture></a>
+
+<sub>Pixel art drawn as plain SVG. Bike data: Capital Bikeshare, Washington, D.C., prepared by Fanaee-T and Gama (2013).</sub>
